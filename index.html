@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gajula Narendra — Portfolio</title>
+<link rel="stylesheet" href="code.css">
+</head>
+<body>
+
+  <div class="grid-bg"></div>
+  <div class="ambient-glow"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <span class="logo">NG</span>
+    <ul class="nav-links" id="navLinks">
+      <li><button data-target="home" class="nav-btn active"><svg class="icon" viewBox="0 0 24 24"><path d="M3 9.5 12 3l9 6.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V9.5Z"/></svg>Home</button></li>
+      <li><button data-target="skills" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>Skills</button></li>
+      <li><button data-target="projects" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Projects</button></li>
+      <li><button data-target="experience" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Experience</button></li>
+      <li><button data-target="education" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>Education</button></li>
+      <li><button data-target="contact" class="nav-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Contact</button></li>
+    </ul>
+    <button id="menuToggle" aria-label="Toggle menu">
+      <svg id="iconMenu" class="icon" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg id="iconClose" class="icon" viewBox="0 0 24 24" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="mobile-menu">
+    <button data-target="home" class="mobile-nav-btn">Home</button>
+    <button data-target="skills" class="mobile-nav-btn">Skills</button>
+    <button data-target="projects" class="mobile-nav-btn">Projects</button>
+    <button data-target="experience" class="mobile-nav-btn">Experience</button>
+    <button data-target="education" class="mobile-nav-btn">Education</button>
+    <button data-target="contact" class="mobile-nav-btn">Contact</button>
+  </div>
+
+  <!-- HERO -->
+  <section id="home" class="section hero">
+    <div class="reveal">
+      <div class="badge"><span class="pulse-dot"></span>Available for Internships</div>
+    </div>
+    <div class="reveal" style="transition-delay:80ms">
+      <h1 class="hero-title"><span class="white-text">Gajula </span><span class="gradient-text">Narendra</span></h1>
+    </div>
+    <div class="reveal" style="transition-delay:160ms">
+      <p class="typed-text"><span id="typed"></span><span class="cursor">|</span></p>
+    </div>
+    <div class="reveal" style="transition-delay:220ms">
+      <p class="hero-desc">3rd year B.Tech (CS–AI) student at Pragati Engineering College, building intelligent web apps and ML solutions. Eager to contribute to real-world products.</p>
+    </div>
+    <div class="reveal" style="transition-delay:280ms">
+      <div class="hero-btns">
+        <button class="btn-primary glow-btn" data-target="projects">View Projects →</button>
+        <button class="btn-secondary" data-target="contact">Get in Touch</button>
+      </div>
+    </div>
+    <div class="reveal" style="transition-delay:340ms">
+      <div class="social-row">
+        <a href="#" title="GitHub" class="social-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.11 2.91.85.09-.67.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg></a>
+        <a href="#" title="LinkedIn" class="social-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.82-1.95 3.75-1.95 4 0 4.75 2.4 4.75 5.5V21h-4v-5.6c0-1.35-.02-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3v5.7h-4z"/></svg></a>
+        <a href="#" title="Email" class="social-btn"><svg class="icon" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a>
+      </div>
+    </div>
+    <div class="reveal" style="transition-delay:400ms">
+      <div class="stats-row">
+        <div class="stat"><div class="stat-val">7.78</div><div class="stat-label">CGPA</div></div>
+        <div class="stat"><div class="stat-val">5+</div><div class="stat-label">Certifications</div></div>
+        <div class="stat"><div class="stat-val">2+</div><div class="stat-label">Projects</div></div>
+        <div class="stat"><div class="stat-val">2027</div><div class="stat-label">Graduating</div></div>
+      </div>
+    </div>
+    <div class="scroll-down"><svg class="icon" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal"><span class="section-label">What I Know</span></div>
+        <div class="reveal" style="transition-delay:60ms"><h2 class="section-title">Skills &amp; <span class="gradient-text">Technologies</span></h2></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="reveal card">
+          <div class="card-head"><svg class="icon accent" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>Programming</div>
+          <div class="tag-wrap">
+            <span class="tag cyan">Python</span><span class="tag cyan">C</span><span class="tag cyan">JavaScript</span>
+            <span class="tag neutral">HTML</span><span class="tag neutral">CSS</span><span class="tag neutral">Data Structures</span>
+          </div>
+        </div>
+        <div class="reveal card" style="transition-delay:80ms">
+          <div class="card-head"><svg class="icon accent" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Frameworks &amp; Tools</div>
+          <div class="tag-wrap">
+            <span class="tag violet">Bootstrap</span><span class="tag violet">Git / GitHub</span><span class="tag violet">REST APIs</span>
+            <span class="tag neutral">MySQL</span><span class="tag neutral">VS Code</span>
+          </div>
+        </div>
+        <div class="reveal card" style="transition-delay:160ms">
+          <div class="card-head"><svg class="icon accent" viewBox="0 0 24 24"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.5A2.5 2.5 0 0 1 4 17.5v-11A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.5A2.5 2.5 0 0 0 20 17.5v-11A2.5 2.5 0 0 0 14.5 2Z"/></svg>AI / Academic</div>
+          <div class="tag-wrap">
+            <span class="tag cyan">Machine Learning</span><span class="tag cyan">Generative AI</span>
+            <span class="tag neutral">Operating Systems</span><span class="tag neutral">DBMS</span><span class="tag neutral">OOP</span><span class="tag neutral">Computer Networks</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal card radar-card" style="transition-delay:200ms">
+        <div class="card-label">Skill Proficiency Radar</div>
+        <div id="radarChart" class="radar-wrap"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal"><span class="section-label">What I've Built</span></div>
+        <div class="reveal" style="transition-delay:60ms"><h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2></div>
+      </div>
+      <div class="projects-grid">
+        <div class="reveal card project-card">
+          <div class="project-icon cyan"><svg class="icon" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div>
+          <h3 class="project-title">Dictionary Application</h3>
+          <p class="project-desc">Full-stack dictionary app with Trie-based prefix search for blazing-fast word retrieval. Real-time meanings and suggestions with a Python backend and responsive frontend.</p>
+          <div class="project-footer">
+            <div class="tag-wrap">
+              <span class="proj-tag">Python</span><span class="proj-tag">Trie DSA</span><span class="proj-tag">JavaScript</span><span class="proj-tag">HTML/CSS</span>
+            </div>
+            <a href="#" class="project-link">Live <svg class="icon small" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+        <div class="reveal card project-card" style="transition-delay:100ms">
+          <div class="project-icon violet"><svg class="icon" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div>
+          <h3 class="project-title">Calculator For All</h3>
+          <p class="project-desc">Multi-functional web app with a standard calculator, age calculator, and stopwatch in one. Demonstrates advanced DOM manipulation, event handling, and responsive design.</p>
+          <div class="project-footer">
+            <div class="tag-wrap">
+              <span class="proj-tag">HTML/CSS</span><span class="proj-tag">JavaScript</span><span class="proj-tag">DOM API</span>
+            </div>
+            <a href="#" class="project-link">Live <svg class="icon small" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container container-sm">
+      <div class="section-head">
+        <div class="reveal"><span class="section-label">Work History</span></div>
+        <div class="reveal" style="transition-delay:60ms"><h2 class="section-title">Professional <span class="gradient-text">Experience</span></h2></div>
+      </div>
+      <div class="reveal timeline" style="transition-delay:100ms">
+        <div class="timeline-line"></div>
+        <div class="timeline-dot"></div>
+        <div class="card">
+          <div class="exp-head">
+            <h3 class="exp-title">AIML Virtual Intern</h3>
+            <span class="exp-date">Oct – Dec 2024</span>
+          </div>
+          <p class="exp-sub">Remote Internship</p>
+          <ul class="exp-list">
+            <li><span class="chev">›</span>Developed and implemented ML models on real-world datasets</li>
+            <li><span class="chev">›</span>Applied analytical thinking to structured AI/ML projects end-to-end</li>
+            <li><span class="chev">›</span>Collaborated with peers to complete tasks within defined timelines</li>
+            <li><span class="chev">›</span>Documented and presented project outcomes effectively</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="reveal"><span class="section-label">Academic Background</span></div>
+        <div class="reveal" style="transition-delay:60ms"><h2 class="section-title">Education &amp; <span class="gradient-text">Certifications</span></h2></div>
+      </div>
+      <div class="edu-grid">
+        <div class="reveal card">
+          <div class="edu-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+          <h3 class="edu-degree">B.Tech – Computer Science (AI)</h3>
+          <p class="edu-school">Pragati Engineering College, Surampalem</p>
+          <div class="tag-wrap">
+            <span class="edu-tag">2023 – 2027</span>
+            <span class="edu-tag score">CGPA: 7.78 / 10</span>
+          </div>
+        </div>
+        <div class="reveal card" style="transition-delay:80ms">
+          <div class="edu-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+          <h3 class="edu-degree">Intermediate – MPC</h3>
+          <p class="edu-school">Narayana Junior College, AP</p>
+          <div class="tag-wrap">
+            <span class="edu-tag">2021 – 2023</span>
+            <span class="edu-tag score">82%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal card" style="transition-delay:180ms">
+        <div class="card-head small-head">
+          <svg class="icon accent" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg>
+          Certifications
+        </div>
+        <div class="tag-wrap">
+          <div class="cert-pill"><span class="cert-dot"></span>Generative AI – Tata</div>
+          <div class="cert-pill"><span class="cert-dot"></span>Python Development</div>
+          <div class="cert-pill"><span class="cert-dot"></span>Data Analyst – Deloitte</div>
+          <div class="cert-pill"><span class="cert-dot"></span>Salesforce</div>
+          <div class="cert-pill"><span class="cert-dot"></span>AI/ML Virtual Internship</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container container-xs">
+      <div class="section-head">
+        <div class="reveal"><span class="section-label">Let's Talk</span></div>
+        <div class="reveal" style="transition-delay:60ms"><h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2></div>
+      </div>
+      <div class="reveal contact-card" style="transition-delay:100ms">
+        <div class="contact-glow"></div>
+        <h3 class="contact-title">Open to Opportunities</h3>
+        <p class="contact-desc">Looking for internships and collaborations in AI, web dev, or full-stack engineering.</p>
+        <div class="contact-rows">
+          <div class="contact-row"><svg class="icon accent" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>narendragajula581@gmail.com</div>
+          <div class="contact-row"><svg class="icon accent" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.99.36 1.96.68 2.9a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.18-1.25a2 2 0 0 1 2.11-.45c.94.32 1.91.55 2.9.68A2 2 0 0 1 22 16.92z"/></svg>+91 6302137828</div>
+          <div class="contact-row"><svg class="icon accent" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>Andhra Pradesh, India</div>
+        </div>
+        <div class="contact-social">
+          <button class="contact-social-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.82-1.95 3.75-1.95 4 0 4.75 2.4 4.75 5.5V21h-4v-5.6c0-1.35-.02-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3v5.7h-4z"/></svg>LinkedIn</button>
+          <button class="contact-social-btn"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.57 2.34 1.11 2.91.85.09-.67.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>GitHub</button>
+          <button class="contact-social-btn"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>LeetCode</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 Gajula Narendra · Built with HTML, CSS &amp; JavaScript</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
